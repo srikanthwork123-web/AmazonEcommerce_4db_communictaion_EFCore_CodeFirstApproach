@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="AmazonEcommerceAPI/AmazonEcommerceAPI.csproj" />
+  </Folder>
+  <Folder Name="/CLASSLIBRIRIES/">
+    <Project Path="AmazonEcommerce_BusinessEntities/AmazonEcommerce_BusinessEntities.csproj" />
+    <Project Path="AmazonEcommerce_Dbconnectivity/AmazonEcommerce_Dbconnectivity.csproj" />
+    <Project Path="AmazonEcommerce_RepositoryLayer/AmazonEcommerce_RepositoryLayer.csproj" />
+    <Project Path="AmazonEcommerce_ServiceLayer/AmazonEcommerce_ServiceLayer.csproj" />
+  </Folder>
+  <Folder Name="/TESTCAES/">
+    <Project Path="AmazonEcommerce_UnitTest/AmazonEcommerce_UnitTest.csproj" />
+  </Folder>
+</Solution>
