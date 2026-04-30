@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\AmazonEcommerce_BusinessEntities\AmazonEcommerce_BusinessEntities.csproj" />
+  </ItemGroup>
+
 </Project>
